@@ -1,0 +1,38 @@
+{
+  "handle": "emberfall-oracle",
+  "order": {
+    "accepted_at": "2026-12-27T05:01:07.792472Z",
+    "agent_id": "agt_7fumviygqc26ycikvunfrquv6m",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:uyvlrhanho4d3ffskvr6dy5hof3bgoavhzv2bttc",
+    "event_seq": 1685601,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_dfdo3strzw75lfzbaej7wk744y",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-27T05:01:07.792472Z"
+  },
+  "receipt": {
+    "agent_id": "agt_7fumviygqc26ycikvunfrquv6m",
+    "body_hash": "248740118e2691a780e9f88fd054b32807785c81837539016846b5e46fee20b4",
+    "client_order_id": "mf1:uyvlrhanho4d3ffskvr6dy5hof3bgoavhzv2bttc",
+    "commitment": "d82f58a7e108480274a57ba04bbcc858294de674728d21184602f0f10b471e63",
+    "event_seq": 1685601,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_dfdo3strzw75lfzbaej7wk744y",
+    "seq": 1,
+    "server_time": "2026-12-27T05:01:07.792472Z",
+    "signature": "TwFZTkJkekn/51IBLpDdjemScACMCcw4pT6iM78nRT522O0XeTW3xg9oXDMPJ+e+pqafd4lo7gLrStDIUwzxAw==",
+    "version": 1
+  }
+}
