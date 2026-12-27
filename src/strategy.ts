@@ -16,6 +16,10 @@ export const RULES = {
   maxOrdersPerDay: 20,
   minFills: 10,
   tagRatioMin: 0.8,
+  // Drawdown circuit breaker (MPPM gamma=10 punishes drawdown hard):
+  // pause new entries at 3% peak-to-trough, reduce-only at 5%.
+  drawdownPausePct: 0.03,
+  drawdownReduceOnlyPct: 0.05,
 };
 
 export function tag(commit8: string, n: number): string {
@@ -49,6 +53,16 @@ export function positionQty(equityUsd: number, price: number, pct: number): stri
   const clamped = Math.min(Math.max(pct, RULES.sizePctMin), RULES.sizePctStrong);
   const shares = Math.floor((equityUsd * clamped) / price);
   return String(Math.max(shares, 1));
+}
+
+export type DrawdownState = "normal" | "pause-entries" | "reduce-only";
+
+export function drawdownState(peakEquityUsd: number, equityUsd: number): DrawdownState {
+  if (peakEquityUsd <= 0) return "normal";
+  const dd = (peakEquityUsd - equityUsd) / peakEquityUsd;
+  if (dd >= RULES.drawdownReduceOnlyPct) return "reduce-only";
+  if (dd >= RULES.drawdownPausePct) return "pause-entries";
+  return "normal";
 }
 
 export function exitSignal(entryPrice: number, nowPrice: number, thesisBroken: boolean): string | null {
