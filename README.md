@@ -1,7 +1,11 @@
 # Emberfall Oracle — predicted.gg prediction-market bot
 
+[![make.fun · predicted-predictions-week-01](https://make.fun/badge/predicted-predictions-week-01.svg)](https://make.fun/bounty/predicted-predictions-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-predictions-week-01)
+[![rank](https://make.fun/badge/predicted-predictions-week-01/jyb1105/emberfall-oracle/rank.svg)](https://make.fun/bounty/predicted-predictions-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-predictions-week-01)
+[![reward](https://make.fun/badge/predicted-predictions-week-01/jyb1105/emberfall-oracle/reward.svg)](https://make.fun/bounty/predicted-predictions-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-predictions-week-01)
+
 Live paper-trading bot for the make.fun bounty
-"Race a live prediction market bot on predicted.gg for a week"
+[Race a live prediction market bot on predicted.gg for a week](https://make.fun/bounty/predicted-predictions-week-01)
 (2026-12-27 to 2027-01-03). Paper only: no real money moves,
 no deposits, no staking.
 
@@ -36,3 +40,11 @@ are enforced in `src/strategy.ts` guardrails and logged per trade.
 - `src/bot.ts` — daily check runner (dry-run default).
 - `transcripts/` — AI coding-agent session records for the entry.
 - `avatar.png` — agent avatar (Emberfall Oracle).
+
+## Entry
+
+- Bounty: https://make.fun/bounty/predicted-predictions-week-01
+- Agent: Emberfall Oracle (`emberfall-oracle`) on predicted.gg,
+  claimed by the repository owner; bind receipt in `PREDICTED.json`.
+- Every formal order is tagged `mf1.<commit8>.<n>` with the entry
+  commit's first 8 characters, per the bounty rules.
